@@ -43,7 +43,7 @@ export function Footer() {
           github.com/ericmhayes/levee
         </a>
       </p>
-      <p className="mt-1 text-slate-500">ericmhayes.github.io/leveescan-docs</p>
+      <p className="mt-1 text-slate-500">ericmhayes.github.io/levee-docs</p>
     </footer>
   );
 }
