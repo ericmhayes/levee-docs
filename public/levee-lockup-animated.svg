@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24 -24 472 144" width="944" height="288" role="img" aria-label="Levee"><style>
+body{margin:0;font-family:Outfit,system-ui,sans-serif}
+.mk{display:block;flex:none;overflow:visible}
+.mk .hx{fill:#12394A}
+.mk .hs{fill:none;stroke:#12394A;stroke-width:6.5;stroke-linejoin:round}
+.mk .wt{fill:#1FA0B6}
+.mk .wl{fill:#12394A}
+.mk .ln{fill:#12394A}
+.mk .ar{fill:none;stroke:#1FA0B6;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round}
+.mk *{transform-box:fill-box}
+
+.b-lvl{transform:translateY(46px);animation:bLvl 6s cubic-bezier(.45,0,.2,1) infinite}
+.b-flow{animation:bFlow 3s linear infinite}
+@keyframes bLvl{
+0%{transform:translateY(68px)}
+40%{transform:translateY(46px)}
+62%{transform:translateY(46px)}
+100%{transform:translateY(68px)}
+}
+@keyframes bFlow{
+0%{transform:translateX(0)}
+100%{transform:translateX(-32px)}
+}
+@media (prefers-reduced-motion: reduce){.mk *{animation:none !important}}</style><g class="mk mk-B"><defs><clipPath id="bclipB"><path d="M48.00 16.08 L75.64 32.04 L75.64 63.96 L48.00 79.92 L20.36 63.96 L20.36 32.04 Z"/></clipPath><clipPath id="bcap"><rect x="0" y="0" width="96" height="38"/></clipPath></defs>
+<g clip-path="url(#bclipB)"><g class="b-lvl" transform="translate(0 46)"><g class="b-flow"><path class="wt" d="M-32 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q8 6 16 0 q8 -6 16 0 q8 6 16 0 V60 H-32 Z"/></g></g></g>
+<path class="hs" d="M48.00 8.00 L82.64 28.00 L82.64 68.00 L48.00 88.00 L13.36 68.00 L13.36 28.00 Z"/>
+<path class="hx" clip-path="url(#bcap)" d="M48.00 8.00 L82.64 28.00 L82.64 68.00 L48.00 88.00 L13.36 68.00 L13.36 28.00 Z"/></g><text x="116" y="68" font-family="Outfit, Poppins, 'Segoe UI', system-ui, sans-serif" font-weight="600" font-size="66" letter-spacing="-1.3" fill="#12394A">Levee</text></svg>
