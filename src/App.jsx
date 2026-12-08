@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import LeveeDashboard, { MOCK_REPORT } from "./LeveeDashboard.jsx";
 import Docs from "./Docs.jsx";
-import { Nav, Footer, GITHUB, TEAL } from "./Layout.jsx";
+import { Nav, Footer, GITHUB, TEAL, asset } from "./Layout.jsx";
 
 function Hero() {
   return (
@@ -11,7 +11,7 @@ function Hero() {
         style={{ background: `radial-gradient(60% 60% at 50% 0%, ${TEAL}22, transparent)` }}
       />
       <div className="relative mx-auto max-w-4xl px-6 pt-20 pb-16 text-center">
-        <img src="/levee-icon-animated.svg" alt="Levee" className="mx-auto h-28 w-28" />
+        <img src={asset("levee-icon-animated.svg")} alt="Levee" className="mx-auto h-28 w-28" />
         <h1 className="mt-8 text-4xl sm:text-5xl font-semibold tracking-tight text-white">
           Hold back the flood of compromised
           <br className="hidden sm:block" /> Terraform releases
