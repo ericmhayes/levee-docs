@@ -52,7 +52,7 @@ severity_overrides:
 ignore:                    # every set field must match
   - rule: TFP006
     path: "docs/**"        # glob against the finding's file/root; ** is recursive
-    match: "webhook.site"  # substring of the message (optional)
+    match: "sandbox.test"  # substring of the message (optional)
     reason: "example URL in docs"`;
 
 const ACTION = `name: levee
@@ -65,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: ericmhayes/levee@v0
+      - uses: ericmhayes/levee@v0.1.0
         with:
           path: .
           fail-on: high
